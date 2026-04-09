@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo-section">
+            <button class="menu-icon">&#9776;</button>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" alt="YouTube Logo" class="logo">
+        </div>
+        
+        <div class="search-section">
+            <input type="text" placeholder="Search">
+            <button class="search-btn">🔍</button>
+        </div>
+
+        <div class="user-section">
+            <div class="user-icon">👤</div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="sidebar">
+            <nav>
+                <a href="#">🏠 Home</a>
+                <a href="#">🩳 Shorts</a>
+                <a href="#">📺 Subscriptions</a>
+                <hr>
+                <a href="#">📚 Library</a>
+                <a href="#">🕒 History</a>
+            </nav>
+        </aside>
+
+        <main class="content">
+            <div class="video-grid">
+
+                <div class="video-card">
+                    <video class="World" controls loop>
+                        <source src="./Kelly_Boesch_Official_Music_Video_-_Beautiful_Things_-_4K_240P.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <div class="channel-icon"></div>
+                        <div class="text-info">
+                            <h3>Kelly_Boesch_Official_Music_Video</h3>
+                            <p>Youtube • 1.2M views • 2 days ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <video class="World" controls>
+                        <source src="./Anyma_LISA_-_Bad_Angel_Official_Music_Video_720P.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <div class="channel-icon"></div>
+                        <div class="text-info">
+                            <h3>Anyma_LISA_-_Bad_Angel_Official_Music_Video</h3>
+                            <p>Anyma • 500K views • 1 week ago</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-card">
+                    <video class="World" controls>
+                        <source src="./Lutt_Le_Gaya_-_Lyrical_Dhurandhar_Ranveer_Singh_Akshaye_Khanna_Shashwat_Sachdev_Simran_C_480P.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <div class="channel-icon"></div>
+                        <div class="text-info">
+                            <h3>Rehman Baloch</h3>
+                            <p>Layari Karachi • 300K views • 3 days ago</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
